@@ -1,0 +1,13 @@
+/input/
+/output/
+/dist/
+__pycache__/
+*.pyc
+*.cpk
+*.CPK
+*.nsp
+*.nsz
+*.nca
+*.keys
+*.tik
+*.cert
