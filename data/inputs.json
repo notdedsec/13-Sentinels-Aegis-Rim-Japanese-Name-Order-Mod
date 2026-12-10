@@ -1,0 +1,18 @@
+{
+  "update_sha256": "13ced0d0e0a7396335682aceedaf43f298edb9fc7e984c0fb27ab777ef0b1450",
+  "release_sha256": "e01d6225487d3f703e053a45e0d05e0dad84c301907bf675ca710e88305f8372",
+  "base": {
+    "Branch.fms": "bfd15f3d0235043bff17f7a17f9878cc04bc21a835b098a2537506889e77d3ff",
+    "CharaName.fms": "0f2847bef242081a3032b1a3c88fe33768c7d26e9d3764630977ad4790de873f",
+    "CloudFixName.fms": "e2640eeef48809588cf171c623bfaa7ffd572d2ffa61dbc821fb8c1041f17604",
+    "DbTrophyList.fms": "bc4f1e41ccd4aaf767156fe91c3d56c23641d1fb508a94920623b38adc4969e8",
+    "HistoryList.fms": "42007847fc28733ce5fe222c7dfaa19670c1ebef45ed6686384c350efbd82222",
+    "MysteryList.fms": "251d492aa86a8e1c5a6fce4305684f53af88106554d3daea4299b162c0f39e72",
+    "SysMsg.fms": "bc165f4e560088cc392a168f52991c0b1487c19e27799c31e36570a545e35d25",
+    "Tips.fms": "4c4d5e8b4c74180138cdb16b3dc972743ffdfbfb0ed8dbfe7694d3df0584686d"
+  },
+  "update": {
+    "scripttext.fms": "c56db41a47b997894208f3b5a3d75f38ba0e01bd0980670e893e3a0559053664",
+    "staffroll.fms": "c3c288549ec640299645b37791147c17d7fbb921acc63e4f0bdacf0d2f400f9c"
+  }
+}

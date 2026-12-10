@@ -1,0 +1,24 @@
+{
+  "historylist.fms": [
+    {
+      "index": 624,
+      "before": "Megumi and Shu's Promise",
+      "after": "Yakushiji and Amiguchi's Promise"
+    }
+  ],
+  "scripttext.fms": [
+    {"index": 2331, "before": "Q-ta...?", "after": "Shiba... Q-ta?"},
+    {"index": 17759, "before": "Miyuki...", "after": "Inaba..."},
+    {"index": 17760, "before": "Inaba...", "after": "Miyuki..."},
+    {
+      "index": 23589,
+      "before": "Huh. Did you forget, Nenji-kun? That was where\nyou proposed to me.",
+      "after": "Huh. Did you forget, Ogata-kun? That was where\nyou proposed to me."
+    },
+    {
+      "index": 23618,
+      "before": "What's wrong, Ryoko...? Are you all right?\nYou're not hurt somewhere, are you?",
+      "after": "What's wrong, Shinonome-kun...? Are you all right?\nYou're not hurt somewhere, are you?"
+    }
+  ]
+}
